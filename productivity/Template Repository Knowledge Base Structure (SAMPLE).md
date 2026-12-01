@@ -1,5 +1,7 @@
 # Template Repository Knowledge Base Structure \(SAMPLE\)
 
+Written by [Jamie Smyth](https://www.linkedin.com/in/jamie-l-smyth/)
+
 This structure is required to make every repository consistently operable by automated agents and humans at scale. As we move toward an AI-first SDLC, repositories must be self-describing, predictable, and safe to modify without relying on tribal knowledge or manual guidance.
 
 The `.ai/` layer serves as a standardized contract that defines how the codebase works, how it should be changed, and what constraints must be respected. It ensures that any agent or developer can reliably understand the repository’s purpose, execute builds and tests, follow correct workflows, and avoid high-risk areas. Without this, automation becomes brittle, inconsistent, and unsafe across teams.
